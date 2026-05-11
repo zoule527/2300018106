@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>信息图展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #525659;
+        }
+        .container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        /* 方案一：PDF 用 embed */
+        embed {
+            width: 100%;
+            height: auto;
+            min-height: 100vh;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- PDF 文件用这个 -->
+        <embed src="孙家凝_2300018106.pdf" type="application/pdf">
+    </div>
+</body>
+</html>
